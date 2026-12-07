@@ -1,6 +1,6 @@
 # MeterBeheer Connector
 
-An example IXON Cloud App that shows a building's electricity consumption from the [Meterbeheer HUB](https://hub.meterbeheer.nl) and flags every quarter-hour in which the average power went above the building's contracted capacity. Going over the contracted capacity can lead to extra charges or fines from the grid operator, so the app makes those moments easy to spot.
+An example IXON Cloud App that shows a building's electricity consumption from the Meterbeheer HUB and flags every quarter-hour in which the average power went above the building's contracted capacity. Going over the contracted capacity can lead to extra charges or fines from the grid operator, so the app makes those moments easy to spot.
 
 It also serves as a reference for building an app on IXON Cloud from two parts:
 
